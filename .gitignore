@@ -1,0 +1,51 @@
+# ──── Environment & Secrets ────
+.env
+
+# ──── Virtual Environment ────
+.venv/
+venv/
+env/
+
+# ──── Python ────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# ──── NLTK Data ────
+nltk_data/
+
+# ──── Generated Indexes (large, rebuild with build_index.py) ────
+data/fever_index/
+
+# ──── Model Caches ────
+*.bin
+*.safetensors
+*.onnx
+
+# ──── Hugging Face / Datasets Cache ────
+.cache/
+
+# ──── IDE / Editor ────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# ──── OS ────
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ──── Jupyter ────
+.ipynb_checkpoints/
+
+# ──── Logs ────
+*.log
